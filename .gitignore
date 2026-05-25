@@ -1,0 +1,23 @@
+# Environment
+.env
+*.env
+
+# Vector store — too large for GitHub
+tenncare_vectorstore/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# Mac
+.DS_Store
+
+# PDFs — regeneratable via scrape_pdfs.py
+tenncare_pdfs/
+tenncare_pdfs_backup/
+BackupPDFS/
+.vscode/
